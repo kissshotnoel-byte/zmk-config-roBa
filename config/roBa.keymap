@@ -36,6 +36,7 @@
         };
     };
 
+/*
     behaviors {
         lt_to_layer_0: lt_to_layer_0 {
             compatible = "zmk,behavior-hold-tap";
@@ -46,6 +47,7 @@
             tapping-term-ms = <200>;
         };
     };
+*/
 
     keymap {
         compatible = "zmk,keymap";
